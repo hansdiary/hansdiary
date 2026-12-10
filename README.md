@@ -55,9 +55,21 @@ A real-time messaging API with authentication and chat rooms.
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=hansdiary&show_icons=true&theme=tokyonight&hide_border=true" />
+<div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansdiary&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    height="160"
+    src="https://github-readme-stats.vercel.app/api?username=hansdiary&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    alt="Hans Diary GitHub Stats"
+  />
+
+  <img
+    height="160"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansdiary&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    alt="Most Used Languages"
+  />
+
+</div>
 
 </div>
 

@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Hans%20Diary&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Backend%20%26%20DevOps&descAlignY=60&descSize=18" width="100%" />
@@ -113,5 +112,3 @@ A real-time messaging API with authentication and communication rooms.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=120&section=footer" width="100%" />
 
 </div>
-```
-
